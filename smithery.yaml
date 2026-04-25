@@ -1,0 +1,14 @@
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    required:
+      - apiKey
+    properties:
+      apiKey:
+        type: string
+        title: WeatherAI API Key
+        description: >
+          Your WeatherAI.io API key. Get a free key at https://weatherai.io/register
+          — includes 1,000 standard calls/day and 50 premium calls/day at no cost.
+  url: "https://api.weatherai.io/mcp?apiKey={{{apiKey}}}"
